@@ -1,0 +1,7 @@
+moto\example\moto\security\jwtTokenProvider.class
+moto\example\moto\security\JwtAuthentication.class
+moto\example\moto\config\JWTConfig.class
+moto\example\moto\config\SwaggerConfig.class
+moto\example\moto\config\securityConfig.class
+moto\example\moto\MotoApplication.class
+moto\example\moto\security\CustomUserDetailsService.class
